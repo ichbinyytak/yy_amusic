@@ -1,29 +1,17 @@
 {
-  "generatedAt": "2026-11-30T02:20:01Z",
-  "testedAt": "2026-11-30T02:20:01Z",
-  "total": 17,
+  "generatedAt": "2026-12-01T09:39:33Z",
+  "testedAt": "2026-12-01T09:39:33Z",
+  "total": 14,
   "sources": [
     {
-      "id": "kw_c_wwwweb_top_12cc",
-      "name": "轻量音源（四平台多源并行） · c.wwwweb.top (kw)",
-      "platform": "kw",
+      "id": "wy_yy_zddyr_top_0e26",
+      "name": "星海音乐源 · yy.zddyr.top (wy)",
+      "platform": "wy",
       "platforms": [
-        "kw"
+        "wy"
       ],
       "status": "ok",
-      "latency_ms": 880.1,
-      "consecutive_fails": 0,
-      "success_count": 3
-    },
-    {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 1241.6,
+      "latency_ms": 1455.8,
       "consecutive_fails": 0,
       "success_count": 20
     },
@@ -35,33 +23,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1580.2,
+      "latency_ms": 1529.6,
       "consecutive_fails": 0,
       "success_count": 13
-    },
-    {
-      "id": "wy_c_wwwweb_top_edf3",
-      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ · c.wwwweb.top (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 1612.9,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
-      "platforms": [
-        "tx"
-      ],
-      "status": "ok",
-      "latency_ms": 1460.1,
-      "consecutive_fails": 0,
-      "success_count": 5
     },
     {
       "id": "kw_haitang",
@@ -71,45 +35,57 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1756.5,
+      "latency_ms": 1555.3,
       "consecutive_fails": 0,
       "success_count": 15
     },
     {
-      "id": "kg_yy_zddyr_top_3843",
-      "name": "juhev0-0-1 · yy.zddyr.top (kg)",
-      "platform": "kg",
+      "id": "kw_c_wwwweb_top_12cc",
+      "name": "轻量音源（四平台多源并行） · c.wwwweb.top (kw)",
+      "platform": "kw",
       "platforms": [
-        "kg"
+        "kw"
       ],
       "status": "ok",
-      "latency_ms": 1850.9,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "wy_api_yutangxiaowu_cn_537b",
-      "name": "轻量音源（四平台多源并行） · api.yutangxiaowu.cn (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 1785.9,
+      "latency_ms": 1380.1,
       "consecutive_fails": 0,
       "success_count": 3
     },
     {
-      "id": "wy_yy_zddyr_top_0e26",
-      "name": "星海音乐源 · yy.zddyr.top (wy)",
-      "platform": "wy",
+      "id": "kw_oiapi_net_0cae",
+      "name": "溯音音源 · oiapi.net (kw)",
+      "platform": "kw",
       "platforms": [
-        "wy"
+        "kw"
       ],
       "status": "ok",
-      "latency_ms": 2310.8,
+      "latency_ms": 1344.9,
       "consecutive_fails": 0,
-      "success_count": 20
+      "success_count": 1
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1768.1,
+      "consecutive_fails": 0,
+      "success_count": 5
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 1841.8,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "kw_yaohu",
@@ -119,9 +95,45 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 3293.1,
+      "latency_ms": 2025.0,
       "consecutive_fails": 0,
       "success_count": 50
+    },
+    {
+      "id": "wy_c_wwwweb_top_edf3",
+      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ · c.wwwweb.top (wy)",
+      "platform": "wy",
+      "platforms": [
+        "wy"
+      ],
+      "status": "ok",
+      "latency_ms": 2246.7,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "kg_yy_zddyr_top_3843",
+      "name": "juhev0-0-1 · yy.zddyr.top (kg)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 2372.0,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 2750.2,
+      "consecutive_fails": 0,
+      "success_count": 20
     },
     {
       "id": "kw_yy_zddyr_top_77cf",
@@ -130,58 +142,10 @@
       "platforms": [
         "kw"
       ],
-      "status": "ok",
-      "latency_ms": 3722.9,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 1,
-      "success_count": 5
-    },
-    {
-      "id": "wy_103_79_184_97_7312",
-      "name": "音乐源 · 103.79.184.97 (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
       "status": "failed",
       "latency_ms": 9999.0,
       "consecutive_fails": 1,
       "success_count": 20
-    },
-    {
-      "id": "kg_103_79_184_97_82c3",
-      "name": "HYWmusic_公益版 · 103.79.184.97 (kg)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 1,
-      "success_count": 10
-    },
-    {
-      "id": "kw_103_79_184_97_9e14",
-      "name": "音乐源 · 103.79.184.97 (kw)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 1,
-      "success_count": 6
     },
     {
       "id": "wy_oiapi",
@@ -192,7 +156,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 15,
+      "consecutive_fails": 16,
       "success_count": 25
     },
     {
@@ -204,7 +168,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 22,
+      "consecutive_fails": 23,
       "success_count": 7
     }
   ]
