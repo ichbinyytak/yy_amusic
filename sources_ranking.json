@@ -1,32 +1,8 @@
 {
-  "generatedAt": "2026-12-01T09:39:33Z",
-  "testedAt": "2026-12-01T09:39:33Z",
-  "total": 14,
+  "generatedAt": "2026-12-02T16:31:44Z",
+  "testedAt": "2026-12-02T16:31:44Z",
+  "total": 12,
   "sources": [
-    {
-      "id": "wy_yy_zddyr_top_0e26",
-      "name": "星海音乐源 · yy.zddyr.top (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 1455.8,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "tx_api_vkeys_cn_f307",
-      "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
-      "platform": "tx",
-      "platforms": [
-        "tx"
-      ],
-      "status": "ok",
-      "latency_ms": 1529.6,
-      "consecutive_fails": 0,
-      "success_count": 13
-    },
     {
       "id": "kw_haitang",
       "name": "海棠SVIP穿透源 (酷我)",
@@ -35,33 +11,9 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1555.3,
+      "latency_ms": 1244.6,
       "consecutive_fails": 0,
       "success_count": 15
-    },
-    {
-      "id": "kw_c_wwwweb_top_12cc",
-      "name": "轻量音源（四平台多源并行） · c.wwwweb.top (kw)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1380.1,
-      "consecutive_fails": 0,
-      "success_count": 3
-    },
-    {
-      "id": "kw_oiapi_net_0cae",
-      "name": "溯音音源 · oiapi.net (kw)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1344.9,
-      "consecutive_fails": 0,
-      "success_count": 1
     },
     {
       "id": "kw_nxinxz",
@@ -71,43 +23,19 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1768.1,
+      "latency_ms": 1243.2,
       "consecutive_fails": 0,
       "success_count": 5
     },
     {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
       "platforms": [
-        "tx"
+        "kg"
       ],
       "status": "ok",
-      "latency_ms": 1841.8,
-      "consecutive_fails": 0,
-      "success_count": 5
-    },
-    {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 2025.0,
-      "consecutive_fails": 0,
-      "success_count": 50
-    },
-    {
-      "id": "wy_c_wwwweb_top_edf3",
-      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ · c.wwwweb.top (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 2246.7,
+      "latency_ms": 1439.7,
       "consecutive_fails": 0,
       "success_count": 20
     },
@@ -119,21 +47,45 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 2372.0,
+      "latency_ms": 1474.5,
       "consecutive_fails": 0,
       "success_count": 20
     },
     {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
+      "id": "tx_api_vkeys_cn_f307",
+      "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
+      "platform": "tx",
       "platforms": [
-        "kg"
+        "tx"
       ],
       "status": "ok",
-      "latency_ms": 2750.2,
+      "latency_ms": 1602.0,
+      "consecutive_fails": 0,
+      "success_count": 13
+    },
+    {
+      "id": "wy_yy_zddyr_top_0e26",
+      "name": "星海音乐源 · yy.zddyr.top (wy)",
+      "platform": "wy",
+      "platforms": [
+        "wy"
+      ],
+      "status": "ok",
+      "latency_ms": 2015.9,
       "consecutive_fails": 0,
       "success_count": 20
+    },
+    {
+      "id": "wy_music_api_gdstudio_xyz_3d9b",
+      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
+      "platform": "wy",
+      "platforms": [
+        "wy"
+      ],
+      "status": "ok",
+      "latency_ms": 1866.8,
+      "consecutive_fails": 0,
+      "success_count": 2
     },
     {
       "id": "kw_yy_zddyr_top_77cf",
@@ -142,10 +94,34 @@
       "platforms": [
         "kw"
       ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 1,
+      "status": "ok",
+      "latency_ms": 2153.4,
+      "consecutive_fails": 0,
       "success_count": 20
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2470.3,
+      "consecutive_fails": 0,
+      "success_count": 50
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 4920.2,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "wy_oiapi",
@@ -156,7 +132,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 16,
+      "consecutive_fails": 17,
       "success_count": 25
     },
     {
@@ -168,7 +144,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 23,
+      "consecutive_fails": 24,
       "success_count": 7
     }
   ]
