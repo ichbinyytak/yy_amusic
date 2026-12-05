@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-04T10:28:44Z",
-  "testedAt": "2026-12-04T10:28:44Z",
-  "total": 16,
+  "generatedAt": "2026-12-05T02:43:05Z",
+  "testedAt": "2026-12-05T02:43:05Z",
+  "total": 12,
   "sources": [
-    {
-      "id": "wy_music_api_gdstudio_xyz_3d9b",
-      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 931.8,
-      "consecutive_fails": 0,
-      "success_count": 2
-    },
     {
       "id": "tx_api_vkeys_cn_f307",
       "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
@@ -23,7 +11,7 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1201.6,
+      "latency_ms": 1251.3,
       "consecutive_fails": 0,
       "success_count": 13
     },
@@ -35,7 +23,43 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1835.6,
+      "latency_ms": 1395.0,
+      "consecutive_fails": 0,
+      "success_count": 5
+    },
+    {
+      "id": "kw_haitang",
+      "name": "海棠SVIP穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1717.0,
+      "consecutive_fails": 0,
+      "success_count": 15
+    },
+    {
+      "id": "kw_oiapi_net_0d41",
+      "name": "非常刀 · oiapi.net (kw)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1533.0,
+      "consecutive_fails": 0,
+      "success_count": 2
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1944.1,
       "consecutive_fails": 0,
       "success_count": 5
     },
@@ -47,7 +71,7 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 2242.2,
+      "latency_ms": 2239.8,
       "consecutive_fails": 0,
       "success_count": 20
     },
@@ -59,33 +83,9 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2953.0,
+      "latency_ms": 2449.2,
       "consecutive_fails": 0,
       "success_count": 50
-    },
-    {
-      "id": "kw_haitang",
-      "name": "海棠SVIP穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 3104.5,
-      "consecutive_fails": 0,
-      "success_count": 15
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 3114.0,
-      "consecutive_fails": 0,
-      "success_count": 5
     },
     {
       "id": "tx_tang_api_s01s_cn_115f",
@@ -95,33 +95,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 3239.9,
+      "latency_ms": 2344.5,
       "consecutive_fails": 0,
       "success_count": 1
-    },
-    {
-      "id": "wy_yy_zddyr_top_0e26",
-      "name": "星海音乐源 · yy.zddyr.top (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 4009.4,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "kg_yy_zddyr_top_3843",
-      "name": "juhev0-0-1 · yy.zddyr.top (kg)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 4719.2,
-      "consecutive_fails": 0,
-      "success_count": 20
     },
     {
       "id": "kw_yy_zddyr_top_77cf",
@@ -131,33 +107,9 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 4982.5,
+      "latency_ms": 4403.9,
       "consecutive_fails": 0,
       "success_count": 20
-    },
-    {
-      "id": "wy_103_79_184_97_7312",
-      "name": "音乐源 · 103.79.184.97 (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 5140.5,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "kg_103_79_184_97_82c3",
-      "name": "HYWmusic_公益版 · 103.79.184.97 (kg)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 1,
-      "success_count": 15
     },
     {
       "id": "wy_api_yutangxiaowu_cn_537b",
@@ -168,7 +120,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 2,
+      "consecutive_fails": 3,
       "success_count": 4
     },
     {
@@ -180,7 +132,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 19,
+      "consecutive_fails": 20,
       "success_count": 25
     },
     {
@@ -192,7 +144,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 26,
+      "consecutive_fails": 27,
       "success_count": 7
     }
   ]
