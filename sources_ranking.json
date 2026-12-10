@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T05:13:22Z",
-  "testedAt": "2026-12-09T05:13:22Z",
-  "total": 10,
+  "generatedAt": "2026-12-10T09:07:15Z",
+  "testedAt": "2026-12-10T09:07:15Z",
+  "total": 9,
   "sources": [
     {
       "id": "tx_api_vkeys_cn_f307",
@@ -11,21 +11,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1345.6,
+      "latency_ms": 1292.6,
       "consecutive_fails": 0,
       "success_count": 13
-    },
-    {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 1461.5,
-      "consecutive_fails": 0,
-      "success_count": 20
     },
     {
       "id": "tx_cyapi_top_ccff",
@@ -35,45 +23,21 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1804.7,
+      "latency_ms": 1401.5,
       "consecutive_fails": 0,
       "success_count": 5
     },
     {
-      "id": "tx_tang_api_s01s_cn_115f",
-      "name": "lx-玉宁熙-Pro · tang.api.s01s.cn (tx)",
-      "platform": "tx",
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
       "platforms": [
-        "tx"
+        "kg"
       ],
       "status": "ok",
-      "latency_ms": 1953.8,
+      "latency_ms": 1838.7,
       "consecutive_fails": 0,
-      "success_count": 1
-    },
-    {
-      "id": "kw_oiapi_net_0d41",
-      "name": "非常刀 · oiapi.net (kw)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 2383.8,
-      "consecutive_fails": 0,
-      "success_count": 1
-    },
-    {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 3050.7,
-      "consecutive_fails": 0,
-      "success_count": 50
+      "success_count": 20
     },
     {
       "id": "kw_haitang",
@@ -83,9 +47,33 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 3898.5,
+      "latency_ms": 1961.9,
       "consecutive_fails": 0,
       "success_count": 15
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 3127.4,
+      "consecutive_fails": 0,
+      "success_count": 50
+    },
+    {
+      "id": "tx_tang_api_s01s_cn_115f",
+      "name": "lx-玉宁熙-Pro · tang.api.s01s.cn (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 3069.9,
+      "consecutive_fails": 0,
+      "success_count": 1
     },
     {
       "id": "kw_nxinxz",
@@ -96,7 +84,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 1,
+      "consecutive_fails": 2,
       "success_count": 5
     },
     {
@@ -108,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 24,
+      "consecutive_fails": 25,
       "success_count": 25
     },
     {
@@ -120,7 +108,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 31,
+      "consecutive_fails": 32,
       "success_count": 7
     }
   ]
