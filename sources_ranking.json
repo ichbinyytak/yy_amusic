@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:07:15Z",
-  "testedAt": "2026-12-10T09:07:15Z",
+  "generatedAt": "2026-12-11T10:43:03Z",
+  "testedAt": "2026-12-11T10:43:03Z",
   "total": 9,
   "sources": [
     {
@@ -11,21 +11,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1292.6,
+      "latency_ms": 1415.2,
       "consecutive_fails": 0,
       "success_count": 13
-    },
-    {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
-      "platforms": [
-        "tx"
-      ],
-      "status": "ok",
-      "latency_ms": 1401.5,
-      "consecutive_fails": 0,
-      "success_count": 5
     },
     {
       "id": "kg_official",
@@ -35,7 +23,7 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 1838.7,
+      "latency_ms": 1728.1,
       "consecutive_fails": 0,
       "success_count": 20
     },
@@ -47,9 +35,21 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1961.9,
+      "latency_ms": 1885.5,
       "consecutive_fails": 0,
       "success_count": 15
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 1804.2,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "kw_yaohu",
@@ -59,7 +59,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 3127.4,
+      "latency_ms": 2137.8,
       "consecutive_fails": 0,
       "success_count": 50
     },
@@ -71,7 +71,7 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 3069.9,
+      "latency_ms": 2738.3,
       "consecutive_fails": 0,
       "success_count": 1
     },
@@ -84,7 +84,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 2,
+      "consecutive_fails": 3,
       "success_count": 5
     },
     {
@@ -96,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 25,
+      "consecutive_fails": 26,
       "success_count": 25
     },
     {
@@ -108,7 +108,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 32,
+      "consecutive_fails": 33,
       "success_count": 7
     }
   ]
