@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T10:43:03Z",
-  "testedAt": "2026-12-11T10:43:03Z",
+  "generatedAt": "2026-12-12T10:50:54Z",
+  "testedAt": "2026-12-12T10:50:54Z",
   "total": 9,
   "sources": [
     {
@@ -11,21 +11,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1415.2,
+      "latency_ms": 1538.2,
       "consecutive_fails": 0,
       "success_count": 13
-    },
-    {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 1728.1,
-      "consecutive_fails": 0,
-      "success_count": 20
     },
     {
       "id": "kw_haitang",
@@ -35,7 +23,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1885.5,
+      "latency_ms": 1895.8,
       "consecutive_fails": 0,
       "success_count": 15
     },
@@ -47,7 +35,7 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1804.2,
+      "latency_ms": 1762.6,
       "consecutive_fails": 0,
       "success_count": 5
     },
@@ -59,9 +47,33 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2137.8,
+      "latency_ms": 2285.6,
       "consecutive_fails": 0,
       "success_count": 50
+    },
+    {
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 2642.0,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2898.5,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "tx_tang_api_s01s_cn_115f",
@@ -71,21 +83,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 2738.3,
+      "latency_ms": 3079.8,
       "consecutive_fails": 0,
       "success_count": 1
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 3,
-      "success_count": 5
     },
     {
       "id": "wy_oiapi",
@@ -96,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 26,
+      "consecutive_fails": 27,
       "success_count": 25
     },
     {
@@ -108,7 +108,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 33,
+      "consecutive_fails": 34,
       "success_count": 7
     }
   ]
