@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:50:54Z",
-  "testedAt": "2026-12-12T10:50:54Z",
+  "generatedAt": "2026-12-13T08:56:19Z",
+  "testedAt": "2026-12-13T08:56:19Z",
   "total": 9,
   "sources": [
     {
@@ -11,21 +11,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1538.2,
+      "latency_ms": 1418.0,
       "consecutive_fails": 0,
       "success_count": 13
-    },
-    {
-      "id": "kw_haitang",
-      "name": "海棠SVIP穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1895.8,
-      "consecutive_fails": 0,
-      "success_count": 15
     },
     {
       "id": "tx_cyapi_top_ccff",
@@ -35,7 +23,19 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1762.6,
+      "latency_ms": 1590.4,
+      "consecutive_fails": 0,
+      "success_count": 5
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2158.9,
       "consecutive_fails": 0,
       "success_count": 5
     },
@@ -47,33 +47,21 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2285.6,
+      "latency_ms": 2851.0,
       "consecutive_fails": 0,
       "success_count": 50
     },
     {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 2642.0,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
+      "id": "kw_haitang",
+      "name": "海棠SVIP穿透源 (酷我)",
       "platform": "kw",
       "platforms": [
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2898.5,
+      "latency_ms": 3562.6,
       "consecutive_fails": 0,
-      "success_count": 5
+      "success_count": 15
     },
     {
       "id": "tx_tang_api_s01s_cn_115f",
@@ -83,9 +71,21 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 3079.8,
+      "latency_ms": 3744.8,
       "consecutive_fails": 0,
       "success_count": 1
+    },
+    {
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 4447.3,
+      "consecutive_fails": 0,
+      "success_count": 20
     },
     {
       "id": "wy_oiapi",
@@ -96,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 27,
+      "consecutive_fails": 28,
       "success_count": 25
     },
     {
@@ -108,7 +108,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 34,
+      "consecutive_fails": 35,
       "success_count": 7
     }
   ]
