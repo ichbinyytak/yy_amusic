@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:10:51Z",
-  "testedAt": "2026-12-15T15:10:51Z",
+  "generatedAt": "2026-12-16T09:22:56Z",
+  "testedAt": "2026-12-16T09:22:56Z",
   "total": 7,
   "sources": [
     {
@@ -11,9 +11,21 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1394.2,
+      "latency_ms": 1269.7,
       "consecutive_fails": 0,
       "success_count": 13
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 1696.0,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "kg_official",
@@ -23,33 +35,9 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 1824.6,
+      "latency_ms": 1876.9,
       "consecutive_fails": 0,
       "success_count": 20
-    },
-    {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 2366.3,
-      "consecutive_fails": 0,
-      "success_count": 50
-    },
-    {
-      "id": "kw_haitang",
-      "name": "海棠SVIP穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 2397.0,
-      "consecutive_fails": 0,
-      "success_count": 15
     },
     {
       "id": "kw_nxinxz",
@@ -59,21 +47,33 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 4397.2,
+      "latency_ms": 1884.0,
       "consecutive_fails": 0,
       "success_count": 5
     },
     {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
+      "id": "kw_haitang",
+      "name": "海棠SVIP穿透源 (酷我)",
+      "platform": "kw",
       "platforms": [
-        "tx"
+        "kw"
       ],
-      "status": "failed",
-      "latency_ms": 9999.0,
-      "consecutive_fails": 1,
-      "success_count": 5
+      "status": "ok",
+      "latency_ms": 2133.2,
+      "consecutive_fails": 0,
+      "success_count": 15
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 3608.3,
+      "consecutive_fails": 0,
+      "success_count": 50
     },
     {
       "id": "wy_oiapi",
@@ -84,7 +84,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 30,
+      "consecutive_fails": 31,
       "success_count": 25
     }
   ]
