@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:00:35Z",
-  "testedAt": "2026-12-18T00:00:35Z",
+  "generatedAt": "2026-12-18T23:59:44Z",
+  "testedAt": "2026-12-18T23:59:44Z",
   "total": 7,
   "sources": [
     {
@@ -11,9 +11,21 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1098.2,
+      "latency_ms": 1867.2,
       "consecutive_fails": 0,
       "success_count": 13
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2117.7,
+      "consecutive_fails": 0,
+      "success_count": 50
     },
     {
       "id": "kw_haitang",
@@ -23,7 +35,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1404.2,
+      "latency_ms": 2288.8,
       "consecutive_fails": 0,
       "success_count": 15
     },
@@ -35,21 +47,9 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 1441.0,
+      "latency_ms": 2324.9,
       "consecutive_fails": 0,
       "success_count": 20
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1404.3,
-      "consecutive_fails": 0,
-      "success_count": 5
     },
     {
       "id": "tx_cyapi_top_ccff",
@@ -59,21 +59,21 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1923.8,
+      "latency_ms": 2149.9,
       "consecutive_fails": 0,
       "success_count": 5
     },
     {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
       "platform": "kw",
       "platforms": [
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2281.7,
+      "latency_ms": 3583.5,
       "consecutive_fails": 0,
-      "success_count": 50
+      "success_count": 5
     },
     {
       "id": "wy_oiapi",
@@ -84,7 +84,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 33,
+      "consecutive_fails": 34,
       "success_count": 25
     }
   ]
