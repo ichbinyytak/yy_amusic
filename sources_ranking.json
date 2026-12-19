@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-18T23:59:44Z",
-  "testedAt": "2026-12-18T23:59:44Z",
-  "total": 7,
+  "generatedAt": "2026-12-19T23:38:34Z",
+  "testedAt": "2026-12-19T23:38:34Z",
+  "total": 8,
   "sources": [
+    {
+      "id": "wy_music_api_gdstudio_xyz_ced4",
+      "name": "全豆要[聚合音源] · music-api.gdstudio.xyz (wy)",
+      "platform": "wy",
+      "platforms": [
+        "wy"
+      ],
+      "status": "ok",
+      "latency_ms": 777.3,
+      "consecutive_fails": 0,
+      "success_count": 3
+    },
     {
       "id": "tx_api_vkeys_cn_f307",
       "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
@@ -11,21 +23,9 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1867.2,
+      "latency_ms": 1104.5,
       "consecutive_fails": 0,
       "success_count": 13
-    },
-    {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 2117.7,
-      "consecutive_fails": 0,
-      "success_count": 50
     },
     {
       "id": "kw_haitang",
@@ -35,21 +35,21 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2288.8,
+      "latency_ms": 1640.3,
       "consecutive_fails": 0,
       "success_count": 15
     },
     {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
       "platforms": [
-        "kg"
+        "kw"
       ],
       "status": "ok",
-      "latency_ms": 2324.9,
+      "latency_ms": 2020.9,
       "consecutive_fails": 0,
-      "success_count": 20
+      "success_count": 50
     },
     {
       "id": "tx_cyapi_top_ccff",
@@ -59,9 +59,21 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 2149.9,
+      "latency_ms": 2112.6,
       "consecutive_fails": 0,
       "success_count": 5
+    },
+    {
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 2628.0,
+      "consecutive_fails": 0,
+      "success_count": 20
     },
     {
       "id": "kw_nxinxz",
@@ -71,7 +83,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 3583.5,
+      "latency_ms": 3530.1,
       "consecutive_fails": 0,
       "success_count": 5
     },
@@ -84,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 34,
+      "consecutive_fails": 35,
       "success_count": 25
     }
   ]
