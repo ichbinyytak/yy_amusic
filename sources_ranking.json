@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-22T02:28:54Z",
-  "testedAt": "2026-12-22T02:28:54Z",
+  "generatedAt": "2026-12-23T00:52:54Z",
+  "testedAt": "2026-12-23T00:52:54Z",
   "total": 7,
   "sources": [
-    {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 780.9,
-      "consecutive_fails": 0,
-      "success_count": 20
-    },
     {
       "id": "tx_api_vkeys_cn_f307",
       "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
@@ -23,9 +11,33 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 922.5,
+      "latency_ms": 1003.0,
       "consecutive_fails": 0,
       "success_count": 13
+    },
+    {
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 1771.1,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 1721.5,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "kw_haitang",
@@ -35,7 +47,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1195.0,
+      "latency_ms": 1923.5,
       "consecutive_fails": 0,
       "success_count": 15
     },
@@ -46,9 +58,9 @@
       "platforms": [
         "kw"
       ],
-      "status": "ok",
-      "latency_ms": 1193.5,
-      "consecutive_fails": 0,
+      "status": "failed",
+      "latency_ms": 9999.0,
+      "consecutive_fails": 1,
       "success_count": 5
     },
     {
@@ -58,22 +70,10 @@
       "platforms": [
         "kw"
       ],
-      "status": "ok",
-      "latency_ms": 1478.1,
-      "consecutive_fails": 0,
+      "status": "failed",
+      "latency_ms": 9999.0,
+      "consecutive_fails": 1,
       "success_count": 50
-    },
-    {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
-      "platforms": [
-        "tx"
-      ],
-      "status": "ok",
-      "latency_ms": 1649.4,
-      "consecutive_fails": 0,
-      "success_count": 5
     },
     {
       "id": "wy_oiapi",
@@ -84,7 +84,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 37,
+      "consecutive_fails": 38,
       "success_count": 25
     }
   ]
