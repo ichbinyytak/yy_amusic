@@ -1,44 +1,8 @@
 {
-  "generatedAt": "2026-12-24T01:00:15Z",
-  "testedAt": "2026-12-24T01:00:15Z",
+  "generatedAt": "2026-12-25T00:57:51Z",
+  "testedAt": "2026-12-25T00:57:51Z",
   "total": 7,
   "sources": [
-    {
-      "id": "wy_music_api_gdstudio_xyz_3d9b",
-      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 1233.1,
-      "consecutive_fails": 0,
-      "success_count": 2
-    },
-    {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1904.8,
-      "consecutive_fails": 0,
-      "success_count": 50
-    },
-    {
-      "id": "kw_haitang",
-      "name": "海棠SVIP穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1932.6,
-      "consecutive_fails": 0,
-      "success_count": 15
-    },
     {
       "id": "kg_official",
       "name": "酷狗官方直通源 (酷狗)",
@@ -47,7 +11,7 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 2065.9,
+      "latency_ms": 1333.7,
       "consecutive_fails": 0,
       "success_count": 20
     },
@@ -59,9 +23,45 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 2068.7,
+      "latency_ms": 1246.4,
       "consecutive_fails": 0,
       "success_count": 5
+    },
+    {
+      "id": "tx_api_vkeys_cn_f307",
+      "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 1508.5,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2043.7,
+      "consecutive_fails": 0,
+      "success_count": 50
+    },
+    {
+      "id": "kw_haitang",
+      "name": "海棠SVIP穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2187.7,
+      "consecutive_fails": 0,
+      "success_count": 15
     },
     {
       "id": "kw_nxinxz",
@@ -71,7 +71,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2898.8,
+      "latency_ms": 2108.6,
       "consecutive_fails": 0,
       "success_count": 5
     },
@@ -84,7 +84,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 39,
+      "consecutive_fails": 40,
       "success_count": 25
     }
   ]
