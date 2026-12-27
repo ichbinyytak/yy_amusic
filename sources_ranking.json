@@ -1,31 +1,19 @@
 {
-  "generatedAt": "2026-12-26T00:44:48Z",
-  "testedAt": "2026-12-26T00:44:48Z",
-  "total": 7,
+  "generatedAt": "2026-12-27T00:14:09Z",
+  "testedAt": "2026-12-27T00:14:09Z",
+  "total": 8,
   "sources": [
     {
-      "id": "kw_haitang",
-      "name": "海棠SVIP穿透源 (酷我)",
-      "platform": "kw",
+      "id": "wy_music_api_gdstudio_xyz_ced4",
+      "name": "全豆要[聚合音源] · music-api.gdstudio.xyz (wy)",
+      "platform": "wy",
       "platforms": [
-        "kw"
+        "wy"
       ],
       "status": "ok",
-      "latency_ms": 1435.7,
+      "latency_ms": 863.0,
       "consecutive_fails": 0,
-      "success_count": 15
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1702.7,
-      "consecutive_fails": 0,
-      "success_count": 5
+      "success_count": 2
     },
     {
       "id": "tx_api_vkeys_cn_f307",
@@ -35,21 +23,33 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1970.1,
+      "latency_ms": 1639.2,
       "consecutive_fails": 0,
       "success_count": 20
     },
     {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
+      "id": "kw_haitang",
+      "name": "海棠SVIP穿透源 (酷我)",
+      "platform": "kw",
       "platforms": [
-        "kg"
+        "kw"
       ],
       "status": "ok",
-      "latency_ms": 2212.9,
+      "latency_ms": 1755.3,
       "consecutive_fails": 0,
-      "success_count": 20
+      "success_count": 15
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "ok",
+      "latency_ms": 1615.0,
+      "consecutive_fails": 0,
+      "success_count": 5
     },
     {
       "id": "kw_yaohu",
@@ -59,16 +59,28 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 2281.8,
+      "latency_ms": 2270.2,
       "consecutive_fails": 0,
       "success_count": 50
     },
     {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
       "platforms": [
-        "tx"
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 2431.4,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
       ],
       "status": "failed",
       "latency_ms": 9999.0,
@@ -84,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 41,
+      "consecutive_fails": 42,
       "success_count": 25
     }
   ]
