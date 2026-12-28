@@ -1,31 +1,19 @@
 {
-  "generatedAt": "2026-12-27T00:14:09Z",
-  "testedAt": "2026-12-27T00:14:09Z",
-  "total": 8,
+  "generatedAt": "2026-12-28T00:24:55Z",
+  "testedAt": "2026-12-28T00:24:55Z",
+  "total": 6,
   "sources": [
     {
-      "id": "wy_music_api_gdstudio_xyz_ced4",
-      "name": "全豆要[聚合音源] · music-api.gdstudio.xyz (wy)",
+      "id": "wy_music_api_gdstudio_xyz_3d9b",
+      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
       "platform": "wy",
       "platforms": [
         "wy"
       ],
       "status": "ok",
-      "latency_ms": 863.0,
+      "latency_ms": 792.4,
       "consecutive_fails": 0,
       "success_count": 2
-    },
-    {
-      "id": "tx_api_vkeys_cn_f307",
-      "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
-      "platform": "tx",
-      "platforms": [
-        "tx"
-      ],
-      "status": "ok",
-      "latency_ms": 1639.2,
-      "consecutive_fails": 0,
-      "success_count": 20
     },
     {
       "id": "kw_haitang",
@@ -35,33 +23,9 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1755.3,
+      "latency_ms": 1493.2,
       "consecutive_fails": 0,
       "success_count": 15
-    },
-    {
-      "id": "tx_cyapi_top_ccff",
-      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
-      "platform": "tx",
-      "platforms": [
-        "tx"
-      ],
-      "status": "ok",
-      "latency_ms": 1615.0,
-      "consecutive_fails": 0,
-      "success_count": 5
-    },
-    {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 2270.2,
-      "consecutive_fails": 0,
-      "success_count": 50
     },
     {
       "id": "kg_official",
@@ -71,9 +35,21 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 2431.4,
+      "latency_ms": 1539.7,
       "consecutive_fails": 0,
       "success_count": 20
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 3034.5,
+      "consecutive_fails": 0,
+      "success_count": 50
     },
     {
       "id": "kw_nxinxz",
@@ -84,7 +60,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 1,
+      "consecutive_fails": 2,
       "success_count": 5
     },
     {
@@ -96,7 +72,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 42,
+      "consecutive_fails": 43,
       "success_count": 25
     }
   ]
