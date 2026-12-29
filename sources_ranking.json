@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-28T00:24:55Z",
-  "testedAt": "2026-12-28T00:24:55Z",
-  "total": 6,
+  "generatedAt": "2026-12-29T03:18:57Z",
+  "testedAt": "2026-12-29T03:18:57Z",
+  "total": 8,
   "sources": [
-    {
-      "id": "wy_music_api_gdstudio_xyz_3d9b",
-      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 792.4,
-      "consecutive_fails": 0,
-      "success_count": 2
-    },
     {
       "id": "kw_haitang",
       "name": "海棠SVIP穿透源 (酷我)",
@@ -23,7 +11,7 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1493.2,
+      "latency_ms": 1376.5,
       "consecutive_fails": 0,
       "success_count": 15
     },
@@ -35,9 +23,33 @@
         "kg"
       ],
       "status": "ok",
-      "latency_ms": 1539.7,
+      "latency_ms": 1442.1,
       "consecutive_fails": 0,
       "success_count": 20
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1325.5,
+      "consecutive_fails": 0,
+      "success_count": 5
+    },
+    {
+      "id": "wy_music_api_gdstudio_xyz_3d9b",
+      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
+      "platform": "wy",
+      "platforms": [
+        "wy"
+      ],
+      "status": "ok",
+      "latency_ms": 1368.3,
+      "consecutive_fails": 0,
+      "success_count": 2
     },
     {
       "id": "kw_yaohu",
@@ -47,20 +59,32 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 3034.5,
+      "latency_ms": 4305.6,
       "consecutive_fails": 0,
       "success_count": 50
     },
     {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
+      "id": "tx_api_vkeys_cn_f307",
+      "name": "星澜聚合音源 (StellarWave) · api.vkeys.cn (tx)",
+      "platform": "tx",
       "platforms": [
-        "kw"
+        "tx"
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 2,
+      "consecutive_fails": 1,
+      "success_count": 20
+    },
+    {
+      "id": "tx_cyapi_top_ccff",
+      "name": "收集の聚合接口(LX版) · cyapi.top (tx)",
+      "platform": "tx",
+      "platforms": [
+        "tx"
+      ],
+      "status": "failed",
+      "latency_ms": 9999.0,
+      "consecutive_fails": 1,
       "success_count": 5
     },
     {
@@ -72,7 +96,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 43,
+      "consecutive_fails": 44,
       "success_count": 25
     }
   ]
