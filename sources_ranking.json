@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2027-01-01T01:44:37Z",
-  "testedAt": "2027-01-01T01:44:37Z",
-  "total": 9,
+  "generatedAt": "2027-01-02T01:45:36Z",
+  "testedAt": "2027-01-02T01:45:36Z",
+  "total": 10,
   "sources": [
     {
-      "id": "kg_official",
-      "name": "酷狗官方直通源 (酷狗)",
-      "platform": "kg",
+      "id": "wy_yy_zddyr_top_c9ba",
+      "name": "星澜聚合音源 (StellarWave) · yy.zddyr.top (wy)",
+      "platform": "wy",
       "platforms": [
-        "kg"
+        "wy"
       ],
       "status": "ok",
-      "latency_ms": 1348.7,
+      "latency_ms": 864.9,
       "consecutive_fails": 0,
-      "success_count": 20
+      "success_count": 1
     },
     {
-      "id": "kw_yaohu",
-      "name": "妖狐直通源 (酷我)",
-      "platform": "kw",
+      "id": "wy_music_api_gdstudio_xyz_3d9b",
+      "name": "轻量音源（四平台多源并行） · music-api.gdstudio.xyz (wy)",
+      "platform": "wy",
       "platforms": [
-        "kw"
+        "wy"
       ],
       "status": "ok",
-      "latency_ms": 1392.7,
+      "latency_ms": 913.8,
       "consecutive_fails": 0,
-      "success_count": 50
+      "success_count": 2
     },
     {
       "id": "kw_haitang",
@@ -35,57 +35,9 @@
         "kw"
       ],
       "status": "ok",
-      "latency_ms": 1398.8,
+      "latency_ms": 1780.7,
       "consecutive_fails": 0,
       "success_count": 15
-    },
-    {
-      "id": "kw_nxinxz",
-      "name": "念心车机穿透源 (酷我)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1398.4,
-      "consecutive_fails": 0,
-      "success_count": 5
-    },
-    {
-      "id": "wy_yy_zddyr_top_c9ba",
-      "name": "星澜聚合音源 (StellarWave) · yy.zddyr.top (wy)",
-      "platform": "wy",
-      "platforms": [
-        "wy"
-      ],
-      "status": "ok",
-      "latency_ms": 1300.0,
-      "consecutive_fails": 0,
-      "success_count": 1
-    },
-    {
-      "id": "kw_yy_zddyr_top_77cf",
-      "name": "星澜聚合音源 (StellarWave) · yy.zddyr.top (kw)",
-      "platform": "kw",
-      "platforms": [
-        "kw"
-      ],
-      "status": "ok",
-      "latency_ms": 1398.3,
-      "consecutive_fails": 0,
-      "success_count": 1
-    },
-    {
-      "id": "kg_yy_zddyr_top_261f",
-      "name": "星澜聚合音源 (StellarWave) · yy.zddyr.top (kg)",
-      "platform": "kg",
-      "platforms": [
-        "kg"
-      ],
-      "status": "ok",
-      "latency_ms": 1408.7,
-      "consecutive_fails": 0,
-      "success_count": 1
     },
     {
       "id": "tx_cyapi_top_ccff",
@@ -95,9 +47,69 @@
         "tx"
       ],
       "status": "ok",
-      "latency_ms": 1967.2,
+      "latency_ms": 1765.4,
       "consecutive_fails": 0,
       "success_count": 5
+    },
+    {
+      "id": "kw_yaohu",
+      "name": "妖狐直通源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1994.4,
+      "consecutive_fails": 0,
+      "success_count": 50
+    },
+    {
+      "id": "kw_yy_zddyr_top_77cf",
+      "name": "星澜聚合音源 (StellarWave) · yy.zddyr.top (kw)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 1753.8,
+      "consecutive_fails": 0,
+      "success_count": 1
+    },
+    {
+      "id": "kw_nxinxz",
+      "name": "念心车机穿透源 (酷我)",
+      "platform": "kw",
+      "platforms": [
+        "kw"
+      ],
+      "status": "ok",
+      "latency_ms": 2001.3,
+      "consecutive_fails": 0,
+      "success_count": 5
+    },
+    {
+      "id": "kg_official",
+      "name": "酷狗官方直通源 (酷狗)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "ok",
+      "latency_ms": 6922.9,
+      "consecutive_fails": 0,
+      "success_count": 20
+    },
+    {
+      "id": "kg_yy_zddyr_top_261f",
+      "name": "星澜聚合音源 (StellarWave) · yy.zddyr.top (kg)",
+      "platform": "kg",
+      "platforms": [
+        "kg"
+      ],
+      "status": "failed",
+      "latency_ms": 9999.0,
+      "consecutive_fails": 1,
+      "success_count": 1
     },
     {
       "id": "wy_oiapi",
@@ -108,7 +120,7 @@
       ],
       "status": "failed",
       "latency_ms": 9999.0,
-      "consecutive_fails": 47,
+      "consecutive_fails": 48,
       "success_count": 25
     }
   ]
